@@ -1,0 +1,27 @@
+plugins {
+    id 'application'
+}
+application{
+    mainClass='org.example.AdditionOperation'
+
+}
+
+group = 'org.example'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+}
+
+test {
+    outputs.upToDateWhen {false}
+    testLogging{
+        events "passed","failed","skipped"
+        exceptionFormat "Full"
+        showStandardStreams= true
+    }
+}
